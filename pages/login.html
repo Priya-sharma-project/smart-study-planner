@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">📚 StudyPlanner</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <div class="auth-page">
+
+    <div class="auth-box" id="loginBox">
+      <h2>Login 👋</h2>
+      <p>Welcome back!</p>
+
+      <input type="text" id="loginName"
+      placeholder="Enter your name...">
+
+      <input type="password" id="loginPass"
+      placeholder="Enter password...">
+
+      <button onclick="login()">Login</button>
+
+      <p>New user? 
+      <span onclick="showSignup()" 
+      class="switch-link">Sign Up</span></p>
+    </div>
+
+    <div class="auth-box" id="signupBox" 
+    style="display:none">
+      <h2>Sign Up 🚀</h2>
+      <p>Create your account!</p>
+
+      <input type="text" id="signupName"
+      placeholder="Enter your name...">
+
+      <input type="password" id="signupPass"
+      placeholder="Create password...">
+
+      <button onclick="signup()">Sign Up</button>
+
+      <p>Already have account? 
+      <span onclick="showLogin()" 
+      class="switch-link">Login</span></p>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <p>Made with ❤️ | Smart Study Planner 2026</p>
+  </footer>
+
+  <script src="../js/auth.js"></script>
+
+</body>
+</html>

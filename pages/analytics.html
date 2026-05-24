@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">📚 StudyPlanner</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="focus-timer.html">Focus Timer</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+    </ul>
+  </nav>
+
+  <div class="analytics-page">
+
+    <h1>Performance Analytics</h1>
+    <p>Track your study progress!</p>
+
+    <div class="analytics-form">
+      <input type="text" id="analyticsSubject"
+      placeholder="Subject name...">
+      <input type="number" id="analyticsScore"
+      placeholder="Score (0-100)" min="0" max="100">
+      <button onclick="addScore()">Add Score</button>
+    </div>
+
+    <div class="scores-section">
+      <h2>Your Scores</h2>
+      <ul id="scoreList"></ul>
+    </div>
+
+    <div class="chart-section">
+      <h2>Performance Chart</h2>
+      <canvas id="myChart" width="600" height="300">
+      </canvas>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <p>Made with ❤️ | Smart Study Planner 2026</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js">
+  </script>
+  <script src="../js/analytics.js"></script>
+
+</body>
+</html>

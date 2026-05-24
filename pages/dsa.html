@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DSA Structures</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">📚 StudyPlanner</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="focus-timer.html">Focus Timer</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+      <li><a href="dsa.html">DSA</a></li>
+    </ul>
+  </nav>
+
+  <div class="dsa-page">
+
+    <div class="dsa-box">
+      <h2>📚 Study History (Stack)</h2>
+      <p>Last In First Out — LIFO</p>
+      <div class="dsa-input">
+        <input type="text" id="historyInput"
+        placeholder="Enter subject studied...">
+        <button onclick="addToHistory()">
+        Add to History</button>
+      </div>
+      <ul id="historyList"></ul>
+      <button class="remove-btn" onclick="popHistory()">
+      Remove Last (Pop)</button>
+    </div>
+
+    <div class="dsa-box">
+      <h2>📋 Task Queue (Queue)</h2>
+      <p>First In First Out — FIFO</p>
+      <div class="dsa-input">
+        <input type="text" id="queueInput"
+        placeholder="Enter task...">
+        <button onclick="addToQueue()">
+        Add to Queue</button>
+      </div>
+      <ul id="queueList"></ul>
+      <button class="remove-btn"
+      onclick="completeQueueTask()">
+      Complete First Task (Dequeue)</button>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <p>Made with ❤️ | Smart Study Planner 2026</p>
+  </footer>
+
+  <script src="../js/dsaStructures.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Timer</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">📚 StudyPlanner</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="focus-timer.html">Focus Timer</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+    </ul>
+  </nav>
+
+  <div class="timer-page">
+
+    <h1>Focus Timer</h1>
+    <p>Stay focused with Pomodoro technique!</p>
+
+    <div class="timer-box">
+
+      <div class="timer-mode">
+        <button onclick="setMode(25, 'Focus')" 
+        class="mode-btn active">Focus</button>
+        <button onclick="setMode(5, 'Short Break')" 
+        class="mode-btn">Short Break</button>
+        <button onclick="setMode(15, 'Long Break')" 
+        class="mode-btn">Long Break</button>
+      </div>
+
+      <div class="timer-display">
+        <span id="minutes">25</span>:
+        <span id="seconds">00</span>
+      </div>
+
+      <div class="timer-controls">
+        <button onclick="startTimer()" 
+        class="timer-btn">Start</button>
+        <button onclick="pauseTimer()" 
+        class="timer-btn">Pause</button>
+        <button onclick="resetTimer()" 
+        class="timer-btn">Reset</button>
+      </div>
+
+      <div class="session-info">
+        <p>Mode: <span id="modeName">Focus</span></p>
+        <p>Sessions: <span id="sessionCount">0</span></p>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Made with ❤️ | Smart Study Planner 2026</p>
+  </footer>
+
+  <script src="../js/pomodoro.js"></script>
+
+</body>
+</html>

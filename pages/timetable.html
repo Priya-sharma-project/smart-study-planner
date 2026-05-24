@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timetable</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">📚 StudyPlanner</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="focus-timer.html">Focus Timer</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+    </ul>
+  </nav>
+
+  <div class="timetable-page">
+
+    <h1>Smart Timetable</h1>
+    <p>Add subjects and generate your schedule!</p>
+
+    <div class="timetable-form">
+      <input type="text" id="subjectInput"
+      placeholder="Enter subject name...">
+      <input type="number" id="hoursInput"
+      placeholder="Hours per day" min="1" max="8">
+      <button onclick="addSubject()">Add Subject</button>
+    </div>
+
+    <div class="subject-list">
+      <h2>Your Subjects</h2>
+      <ul id="subjectList"></ul>
+    </div>
+
+    <button class="generate-btn" 
+    onclick="generateTimetable()">
+    Generate Timetable</button>
+
+    <div class="timetable-output" id="timetableOutput">
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <p>Made with ❤️ | Smart Study Planner 2026</p>
+  </footer>
+
+  <script src="../js/timetable-gen.js"></script>
+
+</body>
+</html>
